@@ -1,0 +1,5 @@
+data_source_name,filter,alert,run_type
+credit_portfolio,[snapshot_month=(2026-03)],utilization_ratio,RUN_ONE_DATA_SOURCE_WITH_PARTITIONS
+credit_portfolio,[snapshot_month=(2026-03)],num_transactions_30d,RUN_ONE_DATA_SOURCE_WITH_PARTITIONS
+credit_portfolio,[snapshot_month=(2026-03)],avg_transaction_amount_30d,RUN_ONE_DATA_SOURCE_WITH_PARTITIONS
+credit_portfolio,[snapshot_month=(2026-03)],channel,RUN_ONE_DATA_SOURCE_WITH_PARTITIONS
